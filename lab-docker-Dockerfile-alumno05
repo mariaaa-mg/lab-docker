@@ -1,0 +1,8 @@
+﻿FROM python:3.11-slim
+
+WORKDIR /app
+COPY reduc-operation-array-par-alumno05.ipynb /app/reduc-operation-array-par-alumno05.ipynb
+
+RUN pip install --no-cache-dir jupyter numpy numba
+
+CMD ["ipython", "/app/reduc-operation-array-par-alumno05.ipynb", "10**5"]
